@@ -1,6 +1,6 @@
 ---
 name: impact-quantification
-description: "Puts a defensible number on a finding or recommendation (revenue, cost savings, risk reduction) as a low / base / high range with documented assumptions and sensitivity. Use for \"how much is this worth?\", sizing an opportunity, ROI of a recommendation, a business case, ranking initiatives by impact, converting an A/B lift into annual dollars, or sizing-style interview questions. Not for computing standard KPIs (business-metrics) or for the experiment readout itself (experiments)."
+description: "Puts a defensible number on a finding or recommendation (revenue, cost savings, risk reduction) as a low / base / high range with documented assumptions and sensitivity. Use for \"how much is this worth?\", sizing an opportunity, ROI of a recommendation, a business case, ranking initiatives by impact, converting an A/B lift into annual dollars, or practicing sizing questions. Not for computing standard KPIs (business-metrics) or for the experiment readout itself (experiments)."
 ---
 
 # Impact Quantification
@@ -42,9 +42,9 @@ An insight without a number is an observation. A number without a range is a gue
 
 ## Learn mode
 
-When the user wants to learn, practice, or prepare for an interview on this method ("learn", "teach me", "explain", "practice", "interview"):
+Only when the user asks to learn or practice this method ("learn", "teach me", "explain", "practice", "quiz me"); otherwise just do the work:
 1. Explain the reasoning behind each step of the workflow above: why it exists and what goes wrong without it. Draw on this skill's reference files.
 2. Walk through a small worked example with concrete numbers (invent a toy dataset if none is given, and say it is invented).
-3. Ask 2-3 interview-style questions one at a time; critique each answer against the workflow and the common traps, then show what a strong answer looks like.
+3. Ask 2-3 practice questions one at a time (case-style if the user is preparing for interviews); critique each answer against the workflow and the common traps, then show what a strong answer looks like.
 
 Worked-example seed: a 2-point activation lift on 50,000 monthly signups worth $30 a month each: build a low / base / high annual range and name the most sensitive input.

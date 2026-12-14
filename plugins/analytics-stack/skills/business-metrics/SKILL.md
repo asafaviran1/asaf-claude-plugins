@@ -1,6 +1,6 @@
 ---
 name: business-metrics
-description: "Calculates and defines standard business and product metrics with every definition choice stated: SaaS MRR movements, ARR, logo and revenue churn, NRR, LTV, CAC, payback, quick ratio; e-commerce GMV, AOV, conversion, ROAS; product DAU/WAU/MAU, stickiness, activation, retention. Organizes them into a North Star / L1 health / L2 diagnostic hierarchy and grades them against benchmarks. Use for board or investor metrics, when teams disagree how churn, LTV, or CAC is calculated, choosing a North Star metric, setting up a metric set for a new product, benchmarking KPIs, or PM and analytics metric interview questions. Not for codifying a definition as semantic-layer YAML (data-definitions), explaining why a metric moved (metric-movement-explainer), or building a retention matrix (cohort-analysis)."
+description: "Calculates and defines standard business and product metrics with every definition choice stated: SaaS MRR movements, ARR, logo and revenue churn, NRR, LTV, CAC, payback, quick ratio; e-commerce GMV, AOV, conversion, ROAS; product DAU/WAU/MAU, stickiness, activation, retention. Organizes them into a North Star / L1 health / L2 diagnostic hierarchy and grades them against benchmarks. Use for board or investor metrics, when teams disagree how churn, LTV, or CAC is calculated, choosing a North Star metric, setting up a metric set for a new product, benchmarking KPIs, or practicing metric questions. Not for codifying a definition as semantic-layer YAML (data-definitions), explaining why a metric moved (metric-movement-explainer), or building a retention matrix (cohort-analysis)."
 ---
 
 # Business Metrics
@@ -47,9 +47,9 @@ Repo procedure: `references/calculator-procedure.md`.
 
 ## Learn mode
 
-When the user wants to learn, practice, or prepare for an interview on this method ("learn", "teach me", "explain", "practice", "interview"):
+Only when the user asks to learn or practice this method ("learn", "teach me", "explain", "practice", "quiz me"); otherwise just do the work:
 1. Explain the reasoning behind each step of the workflow above: why it exists and what goes wrong without it. Draw on this skill's reference files.
 2. Walk through a small worked example with concrete numbers (invent a toy dataset if none is given, and say it is invented).
-3. Ask 2-3 interview-style questions one at a time; critique each answer against the workflow and the common traps, then show what a strong answer looks like.
+3. Ask 2-3 practice questions one at a time (case-style if the user is preparing for interviews); critique each answer against the workflow and the common traps, then show what a strong answer looks like.
 
 Worked-example seed: starting MRR $100K, new $10K, expansion $5K, contraction $2K, churned $4K: compute ending MRR and net revenue retention, then pick a North Star for the product.

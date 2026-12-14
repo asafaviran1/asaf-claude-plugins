@@ -1,6 +1,6 @@
 ---
 name: analyst
-description: "Serves as the entry point and router for the analytics-stack. Classifies a data or analytics question (lookup, why-did-it-move, experiment, retention, funnel, segmentation, trend, metric definition, reconciliation, dashboard, communicate, QA), answers quick lookups and general analyses itself, and hands specialised work to the matching skill. Holds every answer to one checkable format: answer first, definition, the SQL or calculation behind each number, confidence, at most two caveats. Also runs Learn mode, teaching any analytics method step by step with a worked example and interview-style practice. Use for \"/analyst\", \"analyze this\", \"how many...\", \"help me with this data question\", \"where do I start?\", or when the user says learn, teach me, quiz me, practice, or interview prep for analytics or PM metrics. Specialist skills take over once the question type is clear."
+description: "Serves as the entry point and router for the analytics-stack. Classifies a data or analytics question (lookup, why-did-it-move, experiment, retention, funnel, segmentation, trend, metric definition, reconciliation, dashboard, communicate, QA), answers quick lookups and general analyses itself, and hands specialised work to the matching skill. Holds every answer to one checkable format: answer first, definition, the SQL or calculation behind each number, confidence, at most two caveats. Also runs Learn mode, teaching any analytics method step by step with a worked example and practice questions. Use for \"/analyst\", \"analyze this\", \"how many...\", \"help me with this data question\", \"where do I start?\", or when the user says learn, teach me, quiz me, or practice for any analytics method. Specialist skills take over once the question type is clear."
 argument-hint: "<question> | learn <topic>"
 ---
 
@@ -78,17 +78,17 @@ Step-by-step versions: `references/quick-intents.md`.
 
 ## 6. Teaching layer
 
-When the user says learn, teach, explain, practice, quiz, or interview:
+Only when the user says learn, teach, explain, practice, or quiz (otherwise answer normally):
 1. Identify the method and load the specialist skill's SKILL.md and its reference files.
 2. Teach in this order: the question the method answers, the steps with the why behind each, the traps, then a worked example with toy numbers.
-3. Practice: 2-3 interview-style questions, one at a time. Grade each answer with the rubric in `references/learn-mode-playbook.md` (structure, definitions, sanity checks, trade-offs, communication) and show a strong answer.
-4. Offer the next topic on the study path in the playbook. For full mock interviews, keep the interviewer role: ask, wait, probe, then debrief.
+3. Practice: 2-3 practice questions, one at a time. Grade each answer with the rubric in `references/learn-mode-playbook.md` (structure, definitions, sanity checks, trade-offs, communication) and show a strong answer.
+4. Offer the next topic on the study path in the playbook. If the user asks for a mock interview, keep the interviewer role: ask, wait, probe, then debrief.
 
 ## Learn mode
 
-When the user wants to learn, practice, or prepare for an interview on this method ("learn", "teach me", "explain", "practice", "interview"):
+Only when the user asks to learn or practice this method ("learn", "teach me", "explain", "practice", "quiz me"); otherwise just do the work:
 1. Explain the reasoning behind each step of the workflow above: why it exists and what goes wrong without it. Draw on this skill's reference files.
 2. Walk through a small worked example with concrete numbers (invent a toy dataset if none is given, and say it is invented).
-3. Ask 2-3 interview-style questions one at a time; critique each answer against the workflow and the common traps, then show what a strong answer looks like.
+3. Ask 2-3 practice questions one at a time (case-style if the user is preparing for interviews); critique each answer against the workflow and the common traps, then show what a strong answer looks like.
 
 Worked-example seed: a stakeholder asks "how many users signed up last week?": classify it, write the query, and answer in the six-part format from a 3-row toy table.

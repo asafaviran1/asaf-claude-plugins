@@ -1,6 +1,6 @@
 ---
 name: sql
-description: "Writes, reviews, and ties out SQL across dialects (PostgreSQL, Snowflake, BigQuery, Redshift, Databricks, MySQL, SQL Server, DuckDB). Writes readable CTE-based queries with the grain stated, then lints and reviews them for queries that run but return wrong numbers (join fan-out, wrong grain, LEFT JOIN filters, wrong date column, NULL and integer-division traps, average of ratios), proves the grain, ties one number to a trusted source, and checks cost and partition pruning. Use for translating a data need into SQL, optimizing a slow or expensive query, porting between dialects, reviewing AI-written or teammate SQL, a result that \"looks off\", or SQL interview practice. Not for explaining a query to non-technical readers (explain-methodology) or finding why two sources disagree (metric-reconciliation)."
+description: "Writes, reviews, and ties out SQL across dialects (PostgreSQL, Snowflake, BigQuery, Redshift, Databricks, MySQL, SQL Server, DuckDB). Writes readable CTE-based queries with the grain stated, then lints and reviews them for queries that run but return wrong numbers (join fan-out, wrong grain, LEFT JOIN filters, wrong date column, NULL and integer-division traps, average of ratios), proves the grain, ties one number to a trusted source, and checks cost and partition pruning. Use for translating a data need into SQL, optimizing a slow or expensive query, porting between dialects, reviewing AI-written or teammate SQL, a result that \"looks off\", or practicing SQL. Not for explaining a query to non-technical readers (explain-methodology) or finding why two sources disagree (metric-reconciliation)."
 ---
 
 # SQL
@@ -52,9 +52,9 @@ Repo review procedure: `references/review-procedure.md`.
 
 ## Learn mode
 
-When the user wants to learn, practice, or prepare for an interview on this method ("learn", "teach me", "explain", "practice", "interview"):
+Only when the user asks to learn or practice this method ("learn", "teach me", "explain", "practice", "quiz me"); otherwise just do the work:
 1. Explain the reasoning behind each step of the workflow above: why it exists and what goes wrong without it. Draw on this skill's reference files.
 2. Walk through a small worked example with concrete numbers (invent a toy dataset if none is given, and say it is invented).
-3. Ask 2-3 interview-style questions one at a time; critique each answer against the workflow and the common traps, then show what a strong answer looks like.
+3. Ask 2-3 practice questions one at a time (case-style if the user is preparing for interviews); critique each answer against the workflow and the common traps, then show what a strong answer looks like.
 
 Worked-example seed: orders (3 rows) joined to order_items (2 items per order): show revenue doubling from fan-out, then fix it by aggregating items before the join.

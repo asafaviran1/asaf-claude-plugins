@@ -1,6 +1,6 @@
 ---
 name: experiments
-description: "Designs and reads out A/B tests. Design mode writes the hypothesis, picks one primary metric plus guardrails, sets the randomization unit and population, computes sample size, MDE, and duration, gives a feasibility verdict, and pre-registers decision rules. Readout mode checks sample ratio mismatch (SRM) first, then computes per-variant rates, absolute and relative lift with confidence intervals, significance, guardrails, novelty and peeking checks, and ends in ship / don't ship / extend. Use for \"how long should we run this test?\", \"how many users do we need?\", \"what's the smallest effect we can detect?\", \"did the variant win?\", \"is this significant?\", disputed test results, or experiment interview questions. Not for general hypothesis tests outside a controlled experiment (statistical-analysis) or turning a lift into annual dollars (impact-quantification)."
+description: "Designs and reads out A/B tests. Design mode writes the hypothesis, picks one primary metric plus guardrails, sets the randomization unit and population, computes sample size, MDE, and duration, gives a feasibility verdict, and pre-registers decision rules. Readout mode checks sample ratio mismatch (SRM) first, then computes per-variant rates, absolute and relative lift with confidence intervals, significance, guardrails, novelty and peeking checks, and ends in ship / don't ship / extend. Use for \"how long should we run this test?\", \"how many users do we need?\", \"what's the smallest effect we can detect?\", \"did the variant win?\", \"is this significant?\", disputed test results, or practicing experiment questions. Not for general hypothesis tests outside a controlled experiment (statistical-analysis) or turning a lift into annual dollars (impact-quantification)."
 ---
 
 # Experiments
@@ -50,9 +50,9 @@ Repo procedures: `references/design-procedure.md`, `references/readout-procedure
 
 ## Learn mode
 
-When the user wants to learn, practice, or prepare for an interview on this method ("learn", "teach me", "explain", "practice", "interview"):
+Only when the user asks to learn or practice this method ("learn", "teach me", "explain", "practice", "quiz me"); otherwise just do the work:
 1. Explain the reasoning behind each step of the workflow above: why it exists and what goes wrong without it. Draw on this skill's reference files.
 2. Walk through a small worked example with concrete numbers (invent a toy dataset if none is given, and say it is invented).
-3. Ask 2-3 interview-style questions one at a time; critique each answer against the workflow and the common traps, then show what a strong answer looks like.
+3. Ask 2-3 practice questions one at a time (case-style if the user is preparing for interviews); critique each answer against the workflow and the common traps, then show what a strong answer looks like.
 
 Worked-example seed: baseline 4%, 20,000 eligible users a day, target 5% relative lift: size it; then read out 5,000/480 vs. 5,100/530 starting with the SRM check.

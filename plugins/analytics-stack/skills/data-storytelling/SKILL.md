@@ -1,6 +1,6 @@
 ---
 name: data-storytelling
-description: "Turns analysis findings into a decision. Synthesizes findings into ranked insights (so what, why, now what; impact x confidence x actionability), narrates the top ones with one central message and a framework (Situation-Complication-Resolution, Before-After-Bridge, pyramid principle), and condenses them into a 1-2 page executive summary in plain business language with a jargon and readability check. Use when results are a pile of stats with no \"so what\", for \"what does this mean for us?\", \"the bottom line\", a board or leadership brief, a 1-pager, a deck storyline, translating p-values or model output for non-analysts, or practicing how to present findings in an interview. Not for explaining how a number was computed (explain-methodology), sizing the dollar impact (impact-quantification), or a weekly KPI update (recurring-report)."
+description: "Turns analysis findings into a decision. Synthesizes findings into ranked insights (so what, why, now what; impact x confidence x actionability), narrates the top ones with one central message and a framework (Situation-Complication-Resolution, Before-After-Bridge, pyramid principle), and condenses them into a 1-2 page executive summary in plain business language with a jargon and readability check. Use when results are a pile of stats with no \"so what\", for \"what does this mean for us?\", \"the bottom line\", a board or leadership brief, a 1-pager, a deck storyline, translating p-values or model output for non-analysts, or practicing how to present findings. Not for explaining how a number was computed (explain-methodology), sizing the dollar impact (impact-quantification), or a weekly KPI update (recurring-report)."
 ---
 
 # Data Storytelling
@@ -54,9 +54,9 @@ Repo procedures: `references/storytelling-procedure.md`, `references/exec-summar
 
 ## Learn mode
 
-When the user wants to learn, practice, or prepare for an interview on this method ("learn", "teach me", "explain", "practice", "interview"):
+Only when the user asks to learn or practice this method ("learn", "teach me", "explain", "practice", "quiz me"); otherwise just do the work:
 1. Explain the reasoning behind each step of the workflow above: why it exists and what goes wrong without it. Draw on this skill's reference files.
 2. Walk through a small worked example with concrete numbers (invent a toy dataset if none is given, and say it is invented).
-3. Ask 2-3 interview-style questions one at a time; critique each answer against the workflow and the common traps, then show what a strong answer looks like.
+3. Ask 2-3 practice questions one at a time (case-style if the user is preparing for interviews); critique each answer against the workflow and the common traps, then show what a strong answer looks like.
 
 Worked-example seed: five findings from a churn analysis: rank them by impact x confidence x actionability and write an SCR headline for the CFO.

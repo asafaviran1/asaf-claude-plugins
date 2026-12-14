@@ -1,6 +1,6 @@
 ---
 name: metric-movement-explainer
-description: "Explains why a metric changed with numbers that add up: tests whether the move is real, rules out data issues, decomposes it (mix vs. rate for ratio metrics, volume vs. value for totals, factor changes for products), drills down one dimension at a time, and matches the timing to events. Use when a key metric dropped or spiked and someone asks why, for \"is this real or noise?\", post-mortems on business metrics, or \"metric X dropped 10%\" interview cases. Not for two sources disagreeing on the same number (metric-reconciliation) or long-run trend and seasonality (time-series-analysis)."
+description: "Explains why a metric changed with numbers that add up: tests whether the move is real, rules out data issues, decomposes it (mix vs. rate for ratio metrics, volume vs. value for totals, factor changes for products), drills down one dimension at a time, and matches the timing to events. Use when a key metric dropped or spiked and someone asks why, for \"is this real or noise?\", post-mortems on business metrics, or \"metric X dropped 10%\" practice cases. Not for two sources disagreeing on the same number (metric-reconciliation) or long-run trend and seasonality (time-series-analysis)."
 ---
 
 # Metric Movement Explainer
@@ -47,9 +47,9 @@ The question every analyst gets weekly: *"Why did X change?"* This skill answers
 
 ## Learn mode
 
-When the user wants to learn, practice, or prepare for an interview on this method ("learn", "teach me", "explain", "practice", "interview"):
+Only when the user asks to learn or practice this method ("learn", "teach me", "explain", "practice", "quiz me"); otherwise just do the work:
 1. Explain the reasoning behind each step of the workflow above: why it exists and what goes wrong without it. Draw on this skill's reference files.
 2. Walk through a small worked example with concrete numbers (invent a toy dataset if none is given, and say it is invented).
-3. Ask 2-3 interview-style questions one at a time; critique each answer against the workflow and the common traps, then show what a strong answer looks like.
+3. Ask 2-3 practice questions one at a time (case-style if the user is preparing for interviews); critique each answer against the workflow and the common traps, then show what a strong answer looks like.
 
 Worked-example seed: conversion falls from 4.1% to 3.5% while each channel's rate is flat: split the change into mix and rate effects.

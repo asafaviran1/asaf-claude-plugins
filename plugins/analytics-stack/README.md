@@ -1,6 +1,6 @@
 # analytics-stack
 
-One analytics workflow, from a vague question to a signed-off answer, for Claude. It merges two skill sets into 24 non-overlapping skills behind a single entry point, `analyst`, and adds a **Learn mode** to every skill so the same stack works for practice and interview prep.
+One analytics workflow, from a vague question to a signed-off answer, for Claude. It merges two skill sets into 24 non-overlapping skills behind a single entry point, `analyst`, and adds a **Learn mode** to every skill, so the same stack is used for real work and for learning and practicing the methods.
 
 - Anthropic's **Data** plugin (Apache-2.0): SQL dialect knowledge, data profiling, HTML dashboards, chart code, validation pitfalls, company data-skill generator, warehouse connectors.
 - **nimrodfisher/data-analytics-skills** (MIT): step-by-step procedures, calculators (SRM, sample size, MDE, mix vs. rate, LTV/CAC/NRR), templates, and a reviewer agent.
@@ -9,7 +9,7 @@ One analytics workflow, from a vague question to a signed-off answer, for Claude
 
 | Stage | Skill | What it does | Source |
 |---|---|---|---|
-| 0 Entry | `analyst` | Classifies the question, routes it, answers lookups; answer-first format; quick intents; Learn mode and mock interviews | New. Data `analyze` workflow + repo analyst output style and 8 commands |
+| 0 Entry | `analyst` | Classifies the question, routes it, answers lookups; answer-first format; quick intents; Learn mode (teaching and practice) | New. Data `analyze` workflow + repo analyst output style and 8 commands |
 | 1 Scope and context | `scope-analysis` | Triage a request, ask the five questions, plan sub-questions, effort, risks | Repo `request-triage` + `analysis-planning` |
 | | `data-context` | DATA_CONTEXT.md for a project, or a packaged company data skill | Repo `data-context-setup` + Data `data-context-extractor` |
 | 2 Data and SQL | `explore-data` | Profile a new table or file: grain, nulls, distributions, outliers, relationships | Data `explore-data` + repo `programmatic-eda` |
@@ -47,13 +47,13 @@ Each skill has a short `SKILL.md` (the workflow) and loads detail on demand from
 
 ## Learn mode
 
-Every skill ends with the same Learn mode section. Say "teach me", "explain", "practice", "quiz me", or "interview" with a topic, for example:
+Every skill ends with the same Learn mode section. It only turns on when you ask for it; otherwise skills just do the work. Say "teach me", "explain", "practice", or "quiz me" with a topic, for example:
 
 - `/analyst learn A/B test sizing`
 - "Teach me mix vs. rate decomposition, then quiz me."
-- "Mock interview: DAU dropped 8% week over week."
+- "Give me a practice case: DAU dropped 8% week over week."
 
-Claude then explains why each step of the method exists, walks a small worked example with toy numbers, and asks 2-3 interview-style questions one at a time, grading answers on structure, definitions, sanity checks, trade-offs, and communication. The study path and question bank live in `skills/analyst/references/learn-mode-playbook.md`.
+Claude then explains why each step of the method exists, walks a small worked example with toy numbers, and asks 2-3 practice questions one at a time (case-style on request), grading answers on structure, definitions, sanity checks, trade-offs, and communication. The study path and question bank live in `skills/analyst/references/learn-mode-playbook.md`.
 
 ## Optional hooks (Claude Code)
 
