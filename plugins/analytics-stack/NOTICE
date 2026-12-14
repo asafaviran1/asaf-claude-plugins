@@ -1,0 +1,68 @@
+analytics-stack
+Copyright 2026 Asaf Aviran
+
+This plugin combines and modifies material from two sources.
+
+1. Anthropic "Data" plugin and Anthropic "product-management" plugin
+   Licensed under the Apache License, Version 2.0 (see LICENSE-APACHE).
+
+2. nimrodfisher/data-analytics-skills
+   Copyright (c) 2026 Nimrod Fisher
+   Licensed under the MIT License (see LICENSE-MIT).
+
+All adapted material has been modified. Where a source skill's SKILL.md body
+was moved into a skill's references/ folder, its first line names the source
+skill and license. Common modifications throughout: frontmatter removed or
+rewritten, cross-references renamed to the skill names below, file paths
+updated to the skills/<name>/ layout, Data plugin slash-command names updated,
+and a "Learn mode" section added to every SKILL.md.
+
+Skill-by-skill provenance
+-------------------------
+analyst                    New. Includes Data `analyze` (workflow, in references/),
+                           repo output style `analyst` (answer format) and the
+                           repo's eight commands (quick intents), both rewritten.
+scope-analysis             Repo `request-triage` + `analysis-planning`; new SKILL.md.
+data-context               Repo `data-context-setup` + Data `data-context-extractor`
+                           (references and scripts/package_data_skill.py); new SKILL.md.
+explore-data               Data `explore-data` + repo `programmatic-eda`; new SKILL.md.
+data-quality-audit         Repo, SKILL.md body kept; new description.
+sql                        Data `write-query` + `sql-queries` + repo `sql-review`;
+                           new SKILL.md. The presence-only funnel and cohort snippets
+                           in the Data SQL reference carry added warnings.
+data-definitions           Repo `data-dictionary` + `semantic-model-builder`; new SKILL.md.
+cohort-analysis            Repo, body kept; new description; new references/
+                           cohort-sql-patterns.md (includes Data's cohort snippet);
+                           scripts/cohort_query.sql final SELECT changed so that
+                           never-active cohort members stay in the denominator.
+funnel-analysis            Repo, body kept; new description; new references/
+                           ordered-funnel-sql.md replacing Data's presence-only pattern.
+segmentation-analysis      Repo, body kept; new description.
+time-series-analysis       Repo, body kept; new description.
+metric-reconciliation      Repo, body kept; new description.
+experiments                Repo `experiment-design` + `ab-test-analysis`; new SKILL.md.
+metric-movement-explainer  Repo, body kept; new description.
+business-metrics           Repo `business-metrics-calculator` + product-management
+                           `metrics-review` (Product Metrics Hierarchy and Common
+                           Product Metrics sections only); new SKILL.md.
+statistical-analysis       Data, body kept; new description (no longer hidden from
+                           the slash menu).
+visualization              Data `create-viz` + `data-visualization` + repo
+                           `visualization-builder`; new SKILL.md.
+dashboard                  Repo `dashboard-specification` + Data `build-dashboard`
+                           (templates kept in references/); new SKILL.md.
+data-storytelling          Repo `data-storytelling` + `executive-summary`; new SKILL.md.
+recurring-report           Repo, body kept; new description; product-management
+                           `metrics-review` (Metric Review Cadences section) added
+                           as references/review-cadences.md.
+analysis-qa                Repo `analysis-qa` + Data `validate-data`; new SKILL.md.
+explain-methodology        Repo, body kept; new description.
+impact-quantification      Repo, body kept; new description.
+analysis-documentation     Repo, body kept; new description.
+agents/analysis-reviewer   Repo agent; paths updated, examples and references added.
+
+Plugin-level files: .mcp.json and CONNECTORS.md come from the Anthropic Data
+plugin (Snowflake and Databricks entries without URLs removed). hooks/sql_guard.py
+and hooks/session_context.py come from the repo, modified to be off by default
+and to use this plugin's paths. The repo's commands, output style, and
+validation script are not included.

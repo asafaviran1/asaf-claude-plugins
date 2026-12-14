@@ -1,0 +1,25 @@
+{
+  "name": "analytics-stack",
+  "version": "0.2.0",
+  "description": "One analytics workflow from question to sign-off: 24 skills (scope, data context, EDA, SQL, definitions, cohorts, funnels, experiments, metric movement, business metrics, visualization, dashboards, storytelling, QA) behind an analyst router, with a Learn mode in every skill for practice and interview prep. Merges Anthropic's Data plugin with nimrodfisher/data-analytics-skills.",
+  "author": {
+    "name": "Asaf Aviran"
+  },
+  "license": "Apache-2.0 AND MIT",
+  "keywords": [
+    "analytics",
+    "data-analysis",
+    "sql",
+    "ab-testing",
+    "experimentation",
+    "cohort-analysis",
+    "funnel-analysis",
+    "metrics",
+    "dashboards",
+    "data-storytelling",
+    "interview-prep",
+    "learning"
+  ],
+  "homepage": "https://github.com/asafaviran1/asaf-claude-plugins/tree/main/plugins/analytics-stack",
+  "repository": "https://github.com/asafaviran1/asaf-claude-plugins"
+}

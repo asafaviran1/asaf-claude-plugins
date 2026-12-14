@@ -1,0 +1,8 @@
+# Python packages used by the bundled scripts (Python 3.9+)
+pandas>=1.5
+numpy>=1.23
+matplotlib>=3.6
+seaborn>=0.12
+pyyaml>=6.0
+# only for data-definitions/scripts/catalog_extractor.py when reading a live database:
+sqlalchemy>=2.0

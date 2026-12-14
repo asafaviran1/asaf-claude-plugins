@@ -1,0 +1,19 @@
+{
+  "name": "asaf-claude-plugins",
+  "owner": {
+    "name": "Asaf Aviran",
+    "url": "https://github.com/asafaviran1"
+  },
+  "metadata": {
+    "description": "Claude plugins by Asaf Aviran: analytics, product and data workflows."
+  },
+  "plugins": [
+    {
+      "name": "analytics-stack",
+      "source": "./plugins/analytics-stack",
+      "description": "One analytics workflow from question to sign-off: 24 skills (scope, data context, EDA, SQL, definitions, cohorts, funnels, experiments, metric movement, business metrics, visualization, dashboards, storytelling, QA) behind an analyst router, with a Learn mode in every skill for practice and interview prep. Merges Anthropic's Data plugin with nimrodfisher/data-analytics-skills.",
+      "version": "0.2.0",
+      "category": "data"
+    }
+  ]
+}
